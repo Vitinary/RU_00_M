@@ -1490,6 +1490,11 @@ let ru_2000_m = [
 		pack : RU_2000_M_PACK_2,
 		group : 'Mr Credo',
 		song : "Белые облака (2002)"
+	},
+	{
+		pack : RU_2000_M_PACK_2,
+		group : 'Сергей Зверев',
+		song : "Дольче Габбана (2007)"
 	}
 ];
 
