@@ -605,7 +605,8 @@ let ru_2000_m = [
 	{
 		pack : RU_2000_M_PACK_2,
 		group : 'Mr Credo',
-		song : "Автобан (2002)"
+		song : "Автобан (2002)",
+		ignore : true
 	},
 	{
 		pack : RU_2000_M_PACK_1,
@@ -1500,6 +1501,11 @@ let ru_2000_m = [
 		pack : RU_2000_M_PACK_5,
 		group : 'Алексей Хворостян',
 		song : "Я служу России (2006)"
+	},
+	{
+		pack : RU_2000_M_PACK_2,
+		group : 'Mr Credo',
+		song : "Клён (2008)"
 	}
 ];
 
